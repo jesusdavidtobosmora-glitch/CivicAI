@@ -1,0 +1,2 @@
+# CivicAI
+Proyecto productivo SENA
